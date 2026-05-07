@@ -1,0 +1,106 @@
+/* assets/css/home.css */
+
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.body {
+    background-color: #f8f9fa;
+    padding-bottom: 80px;
+}
+
+.container {
+    padding: 20px;
+    max-width: 500px;
+    margin: auto;
+}
+
+/* Bagian Judul (Awal) */
+.awal {
+    margin-bottom: 20px;
+}
+
+/* Kotak Card (Emotional & Curhat) */
+.emotional, .curhat {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* Grid Emotikon (Tadi namanya .mood di PHP kamu) */
+.mood {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 kolom ke samping */
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.mood-btn {
+    background: #f1f2f6;
+    padding: 10px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 10px;
+    font-weight: 600;
+    color: #636e72;
+    cursor: pointer;
+}
+
+.mood-btn span {
+    display: block;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+/* Input & Tombol */
+textarea {
+    width: 100%;
+    height: 100px;
+    background: #f1f2f6;
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    margin-top: 10px;
+    resize: none;
+}
+
+.btn-kirim {
+    width: 100%;
+    background: #ff7675; /* Warna pink/merah sesuai desainmu */
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.btn-posting {
+    background: #6c5ce7; /* Warna ungu biar beda */
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* Styling untuk Footer */
+footer {
+    border-top: 1px solid #e0e0e0; /* Ini garis abu-abu tipis di atas footer */
+    padding: 20px 0;
+    text-align: center;
+    background-color: #ffffff; /* Pastikan backgroundnya putih biar garisnya kelihatan */
+    margin-top: 30px;
+}
+
+.footer-text {
+    font-size: 11px;
+    color: #95a5a6;
+    line-height: 1.5;
+}
